@@ -632,3 +632,176 @@ La implementación requiere coordinación entre Nación, provincias y CABA. El C
 12. Utilizar indicadores verificables para evaluar la política pública.
 
 En conclusión, el Sistema Federado de Datos Sanitarios de Niños, Niñas y Adolescentes se plantea como una política de transformación digital del Estado orientada a combinar interoperabilidad, continuidad sanitaria, protección de datos, seguridad y reconocimiento de derechos. Su implementación deberá ser progresiva, evaluable y jurídicamente compatible con el sistema federal argentino.
+
+#14. PLAN DE DIFUSIÓN
+
+##14.1 Fundamentación
+
+El Plan de Difusión del Sistema Federado de Datos Sanitarios de Niños, Niñas y Adolescentes tiene como finalidad dar a conocer la política pública, informar sobre sus objetivos, promover su aceptación social y facilitar su implementación progresiva en las distintas jurisdicciones del país.
+
+La difusión constituye un componente fundamental del proyecto, ya que la incorporación de herramientas digitales para el intercambio de información sanitaria no depende exclusivamente de su desarrollo tecnológico, sino también del conocimiento, la confianza y la apropiación por parte de las personas destinatarias, los equipos de salud y las instituciones involucradas.
+
+En este sentido, se propone una estrategia de comunicación diferenciada según los públicos destinatarios, contemplando sus necesidades informativas, sus responsabilidades y su grado de participación en la implementación del sistema.
+
+La estrategia se desarrollará en dos momentos principales: una etapa inicial de presentación y sensibilización, y una segunda etapa vinculada con la puesta en marcha, capacitación y utilización efectiva del sistema.
+
+##14.2 Objetivo general
+
+Desarrollar una estrategia de difusión y comunicación institucional que permita dar a conocer el proyecto, informar sobre sus beneficios y alcances, promover el conocimiento de los derechos de niños, niñas y adolescentes en materia de información sanitaria y acompañar la implementación progresiva del sistema a nivel federal.
+
+##14.3 Públicos destinatarios
+
+La difusión estará dirigida a los siguientes actores:
+
+- Niños, niñas y adolescentes, especialmente adolescentes usuarios del sistema.
+- Familias, madres, padres y responsables legales.
+- Profesionales de la salud y equipos interdisciplinarios.
+- Personal administrativo y técnico de establecimientos sanitarios.
+- Autoridades sanitarias nacionales, provinciales y municipales.
+- Instituciones educativas.
+- Organizaciones de la sociedad civil vinculadas con derechos de NNA.
+- Medios de comunicación y canales institucionales.
+
+Se prestará especial atención a los adolescentes, debido a que constituyen uno de los principales usuarios del sistema y son destinatarios centrales de las medidas vinculadas con la autonomía progresiva y la confidencialidad de la información sanitaria.
+
+##14.4 Etapas del Plan de Difusión
+
+Etapa 1. Presentación y lanzamiento del proyecto
+
+Período estimado: 2026–2027.
+
+Esta etapa tiene como propósito dar a conocer la iniciativa, explicar la problemática que busca resolver, presentar sus objetivos y comunicar los principios sobre los que se desarrollará.
+
+Acciones:
+
+- Presentación institucional del proyecto ante autoridades sanitarias y organismos participantes.
+- Elaboración de una identidad visual y materiales informativos.
+- Publicación de comunicados en páginas web oficiales y redes institucionales.
+- Elaboración de infografías y videos breves explicativos.
+- Difusión de información sobre protección de datos, confidencialidad y autonomía progresiva.
+- Presentaciones en espacios de participación juvenil, instituciones educativas y organizaciones sociales.
+
+Destinatarios prioritarios: autoridades sanitarias, adolescentes, instituciones educativas, organizaciones de la sociedad civil y comunidad en general.
+
+Etapa 2. Sensibilización y comunicación de derechos
+
+Período estimado: 2027–2028.
+
+Esta etapa busca promover el conocimiento de los derechos vinculados con la atención sanitaria, la privacidad de los datos personales y la autonomía progresiva de niños, niñas y adolescentes.
+
+Se priorizará el desarrollo de contenidos claros, accesibles y adaptados a diferentes edades, evitando el uso exclusivo de lenguaje técnico o jurídico.
+
+Acciones:
+
+- Campañas informativas dirigidas a adolescentes a través de redes sociales y medios digitales.
+- Producción de videos cortos, animaciones e infografías sobre privacidad y derechos en la atención sanitaria.
+- Difusión de materiales en escuelas, centros de salud, hospitales y espacios comunitarios.
+- Elaboración de preguntas frecuentes sobre el sistema y el tratamiento de la información sanitaria.
+- Talleres participativos con adolescentes para recoger opiniones, inquietudes y propuestas.
+- Promoción de espacios de diálogo sobre confidencialidad, consentimiento y acceso a la información.
+
+Destinatarios prioritarios: adolescentes, niños y niñas, familias, instituciones educativas y organizaciones comunitarias.
+
+Etapa 3. Comunicación de la puesta en marcha y capacitación
+
+Período estimado: 2028–2029.
+
+Durante la implementación piloto se desarrollará una estrategia de comunicación orientada a informar sobre el funcionamiento concreto del sistema y acompañar a los actores que participarán en su utilización.
+
+Acciones:
+
+- Comunicación oficial sobre las jurisdicciones y establecimientos incorporados al piloto.
+- Jornadas de presentación del sistema en hospitales y centros de salud.
+- Capacitación de profesionales sanitarios y personal administrativo.
+- Distribución de manuales de uso, guías rápidas y protocolos de acceso.
+- Creación de materiales específicos para adolescentes sobre el funcionamiento de sus mecanismos de privacidad y acceso.
+- Habilitación de canales de consulta, orientación y reporte de inconvenientes.
+- Difusión de avances, resultados preliminares y aprendizajes de la etapa piloto.
+
+Destinatarios prioritarios: profesionales de la salud, personal administrativo, responsables técnicos, adolescentes usuarios del sistema y familias.
+
+Etapa 4. Difusión del escalamiento federal
+
+Período estimado: 2029–2030.
+
+Una vez evaluada la experiencia piloto, la difusión acompañará la incorporación progresiva de nuevas jurisdicciones, establecimientos y usuarios.
+
+Acciones:
+
+- Campañas de comunicación para informar la incorporación de nuevas jurisdicciones.
+- Difusión de resultados y avances de implementación.
+- Publicación de informes institucionales de seguimiento.
+- Actualización de materiales informativos y tutoriales.
+- Realización de jornadas federales de intercambio de experiencias.
+- Difusión de buenas prácticas y recomendaciones.
+- Fortalecimiento de la comunicación entre organismos nacionales, provinciales y locales.
+
+Destinatarios prioritarios: población usuaria, autoridades jurisdiccionales, establecimientos sanitarios, equipos de salud, organizaciones sociales y comunidad en general.
+
+##14.5 Estrategia de comunicación según destinatarios
+
+Destinatario| Objetivo comunicacional| Medios y herramientas
+Adolescentes| Informar sobre el sistema, sus derechos, la privacidad y los mecanismos de acceso a la información sanitaria.| Redes sociales, videos breves, infografías, campañas digitales, talleres participativos y materiales en centros de salud.
+Niños y niñas| Explicar de manera sencilla qué es la información sanitaria y por qué se protege.| Material ilustrado, recursos audiovisuales adaptados a la edad y actividades educativas.
+Familias y responsables legales| Informar sobre el funcionamiento del sistema, el resguardo de la información y su rol en el acompañamiento sanitario.| Folletos, preguntas frecuentes, reuniones informativas, portales institucionales y centros de salud.
+Profesionales de la salud| Promover el conocimiento de los protocolos, las reglas de acceso, la confidencialidad y las responsabilidades profesionales.| Capacitaciones, jornadas, manuales, protocolos, plataformas de formación y comunicaciones internas.
+Personal administrativo y técnico| Facilitar la correcta utilización del sistema y el cumplimiento de los procedimientos de seguridad.| Manuales operativos, instructivos, capacitaciones técnicas y canales de asistencia.
+Autoridades sanitarias| Informar sobre objetivos, avances, responsabilidades, resultados e indicadores de implementación.| Informes ejecutivos, reuniones institucionales, presentaciones técnicas y espacios de coordinación federal.
+Instituciones educativas y organizaciones sociales| Facilitar la difusión de derechos y promover la participación de la comunidad.| Materiales educativos, talleres, campañas colaborativas y jornadas de sensibilización.
+Comunidad en general| Dar a conocer la política pública, sus objetivos, beneficios y mecanismos de protección.| Medios de comunicación, páginas oficiales, redes sociales, campañas institucionales y comunicados públicos.
+
+##14.6 Canales de difusión
+
+Se utilizará una combinación de canales digitales, institucionales y presenciales, procurando garantizar un alcance federal y accesibilidad a diferentes grupos poblacionales.
+
+Canales digitales:
+
+- Redes sociales oficiales.
+- Portales web de organismos sanitarios.
+- Videos informativos.
+- Infografías digitales.
+- Campañas de comunicación.
+- Tutoriales y preguntas frecuentes.
+
+Canales institucionales:
+
+- Hospitales y centros de salud.
+- Ministerios de Salud provinciales.
+- Ministerio de Salud de la Nación.
+- Espacios de coordinación del COFESA.
+- Instituciones educativas.
+- Organismos de protección de derechos de NNA.
+
+Canales presenciales:
+
+- Jornadas de presentación.
+- Talleres participativos.
+- Capacitaciones.
+- Reuniones informativas.
+- Actividades comunitarias.
+- Espacios de consulta en establecimientos sanitarios.
+
+##14.7 Evaluación del Plan de Difusión
+
+El Plan de Difusión será evaluado mediante indicadores que permitan medir el alcance de las acciones, el nivel de conocimiento de la población destinataria y la participación de los actores involucrados.
+
+Objetivo| Indicador| Meta estimada
+Difundir la existencia del sistema| Alcance de campañas y publicaciones| Crecimiento progresivo durante la implementación
+Informar a adolescentes| Cantidad de adolescentes alcanzados por acciones de difusión| Cobertura progresiva en jurisdicciones incorporadas
+Capacitar equipos de salud| Personal capacitado en funcionamiento y protocolos| ≥ 90% del personal involucrado
+Promover el conocimiento de derechos| Nivel de comprensión de los contenidos difundidos| Mejora respecto de la línea de base
+Fortalecer la participación| Cantidad de talleres y espacios participativos realizados| Implementación periódica durante el piloto y escalamiento
+Facilitar el acceso a información| Materiales disponibles en establecimientos incorporados| 100% de establecimientos participantes
+Acompañar la implementación| Consultas recibidas y resueltas en canales de asistencia| Seguimiento periódico y mejora continua
+
+Las metas de alcance y conocimiento deberán establecerse y ajustarse a partir de la línea de base, los recursos disponibles y las características de cada jurisdicción.
+
+##14.8 Consideraciones finales
+
+La difusión del Sistema Federado de Datos Sanitarios de Niños, Niñas y Adolescentes deberá concebirse como un proceso permanente y transversal a todas las etapas de implementación, y no únicamente como una actividad de lanzamiento.
+
+La estrategia deberá priorizar a los adolescentes mediante canales, formatos y lenguajes adecuados a sus prácticas comunicacionales, garantizando que conozcan sus derechos, comprendan el funcionamiento general del sistema y puedan acceder a información clara sobre el tratamiento de sus datos sanitarios.
+
+Asimismo, la comunicación dirigida a las familias, los equipos de salud y las autoridades permitirá fortalecer la confianza institucional, facilitar la adopción de la herramienta y promover una utilización responsable.
+
+De esta manera, el Plan de Difusión contribuirá a que la implementación tecnológica se acompañe de un proceso de información, participación y apropiación social, fortaleciendo la legitimidad y sostenibilidad de la política pública.
